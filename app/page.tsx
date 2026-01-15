@@ -232,13 +232,13 @@ export default function QuizFunnel() {
 
         <div className="flex-1 flex items-center justify-center p-4">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
+            <div className="text-center pt-6">
               <Image
                 src="/logo.png"
                 alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
+                width={180}
+                height={180}
+                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
                 priority
               />
             </div>
@@ -284,13 +284,13 @@ export default function QuizFunnel() {
 
         <div className="flex-1 flex items-center justify-center p-4">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
+            <div className="text-center pt-6">
               <Image
                 src="/logo.png"
                 alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
+                width={180}
+                height={180}
+                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
               />
             </div>
 
@@ -369,13 +369,13 @@ export default function QuizFunnel() {
 
         <div className="flex-1 flex items-center justify-center p-4">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
+            <div className="text-center pt-6">
               <Image
                 src="/logo.png"
                 alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
+                width={180}
+                height={180}
+                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
               />
             </div>
 
@@ -485,13 +485,13 @@ export default function QuizFunnel() {
 
         <div className="flex-1 flex items-center justify-center p-4">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
+            <div className="text-center pt-6">
               <Image
                 src="/logo.png"
                 alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
+                width={180}
+                height={180}
+                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
               />
             </div>
 

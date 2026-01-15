@@ -37,6 +37,44 @@ type FormData = {
   water: string
 }
 
+const Header = () => (
+  <header className="w-full bg-gray-50 border-b border-gray-300 py-4 px-4 sm:px-6 pointer-events-none fixed top-0 left-0 right-0 z-40">
+    <div className="max-w-7xl mx-auto flex items-center justify-center relative">
+      {/* Left decoration */}
+      <div className="absolute left-0 flex items-center gap-2">
+        <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
+        <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse delay-75" />
+        <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse delay-150" />
+      </div>
+
+      {/* Center logo */}
+      <Image
+        src="/logo.png"
+        alt="Gelatina Bariátrica Logo"
+        width={120}
+        height={120}
+        className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
+        priority
+      />
+
+      {/* Right decoration */}
+      <div className="absolute right-0 flex items-center gap-2">
+        <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse" />
+        <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse delay-75" />
+        <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse delay-150" />
+      </div>
+    </div>
+  </header>
+)
+
+const Footer = () => (
+  <footer className="w-full bg-gray-50 border-t border-gray-300 py-4 px-4 sm:px-6 pointer-events-none">
+    <div className="max-w-7xl mx-auto text-center text-sm text-gray-600">
+      <p>© 2025 Gelatina Bariátrica. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+)
+
 export default function QuizFunnel() {
   const [step, setStep] = useState(0)
   const [formData, setFormData] = useState<FormData>({
@@ -226,23 +264,13 @@ export default function QuizFunnel() {
   if (step === 1) {
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center pt-6">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={180}
-                height={180}
-                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
-                priority
-              />
-            </div>
-
             <div className="space-y-4">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Primeiro, como podemos te chamar?</h2>
               <p className="text-gray-600">Queremos personalizar sua experiência</p>
@@ -270,6 +298,7 @@ export default function QuizFunnel() {
             </Button>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -278,22 +307,13 @@ export default function QuizFunnel() {
   if (step === 2) {
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center pt-6">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={180}
-                height={180}
-                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -355,6 +375,7 @@ export default function QuizFunnel() {
             </Card>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -363,22 +384,13 @@ export default function QuizFunnel() {
   if (step === 3) {
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center pt-6">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={180}
-                height={180}
-                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -440,6 +452,7 @@ export default function QuizFunnel() {
             </Card>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -479,22 +492,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center pt-6">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={180}
-                height={180}
-                className="mx-auto w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -540,6 +544,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -575,22 +580,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -628,6 +624,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -663,22 +660,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -726,6 +714,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -734,22 +723,13 @@ export default function QuizFunnel() {
   if (step === 7) {
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -811,6 +791,7 @@ export default function QuizFunnel() {
             </Card>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -827,22 +808,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -885,6 +857,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -893,11 +866,12 @@ export default function QuizFunnel() {
   if (step === 9) {
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-2xl w-full space-y-8">
             <button
               onClick={handleBack}
@@ -944,6 +918,7 @@ export default function QuizFunnel() {
             </Button>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -958,22 +933,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -1015,6 +981,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -1030,22 +997,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -1080,6 +1038,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -1094,22 +1053,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -1144,6 +1094,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
@@ -1158,22 +1109,13 @@ export default function QuizFunnel() {
 
     return (
       <div className="min-h-screen bg-white flex flex-col">
-        <div className="w-full bg-gray-100 h-3">
+        <Header />
+        <div className="w-full bg-gray-100 h-3 fixed top-[88px] sm:top-[96px] md:top-[112px] left-0 right-0 z-30">
           <div className="bg-green-600 h-3 transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
 
-        <div className="flex-1 flex items-center justify-center p-4">
+        <div className="flex-1 flex items-center justify-center p-4 pt-32 sm:pt-36 md:pt-40">
           <div className="max-w-lg w-full space-y-8">
-            <div className="text-center">
-              <Image
-                src="/logo.png"
-                alt="Gelatina Bariátrica Logo"
-                width={120}
-                height={120}
-                className="mx-auto w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-contain"
-              />
-            </div>
-
             <button
               onClick={handleBack}
               className="text-gray-400 hover:text-gray-600 transition-colors p-3 -ml-2 touch-manipulation"
@@ -1208,6 +1150,7 @@ export default function QuizFunnel() {
             </div>
           </div>
         </div>
+        <Footer />
       </div>
     )
   }
